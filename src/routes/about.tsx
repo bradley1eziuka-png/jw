@@ -55,11 +55,39 @@ function AboutPage() {
               J W Cleaning is an owner-operated business serving Davison, Michigan and surrounding
               communities, including Lapeer County, Goodrich, Millington, Otisville, and Ortonville.
               The focus is simple: personal attention, dependable service, and doing the job right,
-              whether it&rsquo;s a{" "}
-              <Link to="/services" className="font-medium text-primary hover:underline">
-                commercial cleaning or carpet cleaning
-              </Link>{" "}
-              project.
+              whether it&rsquo;s{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                commercial cleaning
+              </Link>
+              ,{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-janitorial-services" }}
+                className="font-medium text-primary hover:underline"
+              >
+                janitorial service
+              </Link>
+              , or{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "residential-carpet-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                carpet cleaning for your home
+              </Link>
+              . Commercial customers can also ask about{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-carpet-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                commercial carpet cleaning
+              </Link>
+              .
             </p>
             <ul className="mt-7 flex flex-col gap-3">
               {POINTS.map((p) => (

@@ -38,9 +38,31 @@ export function AboutSection() {
               cleaning services and leave customers happy with the results.
             </p>
             <p className="mt-4 text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-              More than three decades later, that commitment hasn&rsquo;t changed. From commercial
-              cleaning and janitorial services to carpet and tile cleaning, Willy takes personal
-              pride in doing the job right.
+              More than three decades later, that commitment hasn&rsquo;t changed. From{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                commercial cleaning
+              </Link>{" "}
+              and{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-janitorial-services" }}
+                className="font-medium text-primary hover:underline"
+              >
+                janitorial services
+              </Link>{" "}
+              to{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "residential-carpet-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                carpet cleaning for homes
+              </Link>{" "}
+              and tile, Willy takes personal pride in doing the job right.
             </p>
             <p className="mt-4 text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
               When you choose J W Cleaning, you&rsquo;re working with an experienced local

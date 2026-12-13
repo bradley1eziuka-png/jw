@@ -51,6 +51,8 @@ export type Service = {
   cta: string;
   /** Contextual links to related services, with descriptive anchor text. */
   related: { slug: string; anchor: string }[];
+  /** Optional extra content blocks shown under the overview (heading + paragraphs). */
+  sections?: { heading: string; body: string[] }[];
 };
 
 const allServices: Service[] = [
@@ -196,7 +198,34 @@ const allServices: Service[] = [
       "Straightforward estimates",
       "Experience since 1992",
     ],
+    sections: [
+      {
+        heading: "Carpet cleaning for homes in Davison and nearby",
+        body: [
+          "J W Cleaning is owner-operated by Willy Robere and has been cleaning in the Davison area since 1992. Residential carpet cleaning is for homes across Davison, Goodrich, Millington, Otisville, Ortonville and Lapeer County who want to talk to the person actually doing the work.",
+          "Living rooms, bedrooms, hallways and stairs see the most wear. When you request an estimate, tell us which rooms you have in mind, roughly how large they are and whether any areas, such as a stain or a high-traffic path, are a concern. We'll follow up to go over the details with you.",
+        ],
+      },
+      {
+        heading: "Requesting a carpet cleaning estimate",
+        body: [
+          "Call (810) 397-3562 or use the estimate form on this page. Share your town, the rooms or areas you'd like cleaned and when you'd like service. You'll talk with the owner, and your estimate is based on your home rather than a one-size-fits-all package.",
+        ],
+      },
+    ],
     faqs: [
+      {
+        q: "Can you help with stains in my carpet?",
+        a: "Tell us about the stain when you request your estimate: where it is, what caused it and how long it has been there. We'll talk through what to expect for your carpet before you book. Results can depend on the stain and the carpet.",
+      },
+      {
+        q: "Do you clean carpets in my town?",
+        a: "We serve homes in Davison, Goodrich, Millington, Otisville, Ortonville and the rest of Lapeer County. If you're nearby and not sure, call (810) 397-3562 and ask.",
+      },
+      {
+        q: "Do you also clean carpet for businesses?",
+        a: "Yes. J W Cleaning offers commercial carpet cleaning for offices and other business properties, as well as commercial cleaning and janitorial services.",
+      },
       {
         q: "How should I prepare for an estimate?",
         a: "Have a list of the rooms or carpeted areas you'd like cleaned, plus any concerns such as stains or high-traffic spots. That helps us give you a clearer estimate.",
@@ -217,6 +246,7 @@ const allServices: Service[] = [
     related: [
       { slug: "upholstery-cleaning", anchor: "Learn about upholstery cleaning" },
       { slug: "mattress-cleaning", anchor: "Mattress cleaning" },
+      { slug: "tile-grout-cleaning", anchor: "Tile and grout cleaning" },
     ],
   },
   {

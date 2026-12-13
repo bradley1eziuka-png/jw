@@ -81,7 +81,31 @@ function ServiceAreasIndex() {
 
           <Reveal className="mx-auto mt-12 max-w-2xl text-center">
             <p className="text-sm text-muted-foreground">
-              Looking for something specific?{" "}
+              Homeowners can learn about{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "residential-carpet-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                residential carpet cleaning
+              </Link>
+              ; businesses can see{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-cleaning" }}
+                className="font-medium text-primary hover:underline"
+              >
+                commercial cleaning
+              </Link>{" "}
+              and{" "}
+              <Link
+                to="/services/$slug"
+                params={{ slug: "commercial-janitorial-services" }}
+                className="font-medium text-primary hover:underline"
+              >
+                janitorial services
+              </Link>
+              . Looking for something else?{" "}
               <Link to="/services" className="font-medium text-primary hover:underline">
                 Browse all cleaning services
               </Link>{" "}

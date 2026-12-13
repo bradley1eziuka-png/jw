@@ -90,8 +90,21 @@ export function ServiceDetail() {
             <p className="mt-4 text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
               {service.overview}
             </p>
+            {service.sections?.map((sec) => (
+              <div key={sec.heading} className="mt-8">
+                <h3 className="text-xl font-bold text-foreground sm:text-2xl">{sec.heading}</h3>
+                {sec.body.map((para) => (
+                  <p
+                    key={para}
+                    className="mt-3 text-pretty text-base leading-relaxed text-muted-foreground"
+                  >
+                    {para}
+                  </p>
+                ))}
+              </div>
+            ))}
             {service.related.length ? (
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
                 Also see:{" "}
                 {service.related.map((r, i) => (
                   <span key={r.slug}>
