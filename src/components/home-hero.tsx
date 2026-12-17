@@ -2,6 +2,7 @@ import { Phone, CalendarCheck, Clock, UserCheck } from "lucide-react";
 import { business, phoneDisplay, phoneHref } from "@/lib/business";
 import { EstimateForm } from "@/components/estimate-form";
 import { Reveal } from "@/components/reveal";
+import { GoogleRatingBadge } from "@/components/google-reviews";
 
 const TRUST = [
   { icon: CalendarCheck, label: "Established in 1992" },
@@ -32,6 +33,9 @@ export function HomeHero() {
             <span className="mb-4 inline-block text-xs font-semibold uppercase tracking-[0.2em] text-primary">
               {business.businessType}
             </span>
+            <div className="mb-5">
+              <GoogleRatingBadge />
+            </div>
             <h1 className="text-balance text-4xl font-bold leading-[1.08] text-foreground sm:text-5xl lg:text-[3.6rem]">
               Commercial &amp; Carpet Cleaning in Davison, MI Since 1992
             </h1>

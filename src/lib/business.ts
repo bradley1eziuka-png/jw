@@ -112,6 +112,16 @@ export interface BusinessConfig {
     images: ImageRef[];
   };
 
+  // ── Google reviews ────────────────────────────────────────────────────
+  googleReviews: {
+    /** Overall Google rating (e.g. 4.5). Update when the profile rating changes. */
+    rating: number;
+    /** Total number of Google reviews on the profile. */
+    count: number;
+    /** Reviews shown as cards (all displayed with five stars; list only 5-star reviews). */
+    items: { name: string; text: string }[];
+  };
+
   // ── Lead form ─────────────────────────────────────────────────────────
   form: {
     /** "formspree" posts to `endpoint`. "demo" never sends anything (and says so on screen). */
@@ -268,6 +278,28 @@ As an owner-operated local business, J W Cleaning believes in personal attention
         src: IMG.svcFloorStripping,
         alt: "Floor machine cleaning a tiled floor (illustrative image)",
       },
+    ],
+  },
+
+  // ── Google reviews (real data from the Google Business Profile) ───────
+  googleReviews: {
+    rating: 4.5,
+    count: 6,
+    /** Only reviews copied verbatim from the Google profile. Never invent or edit review text. */
+    items: [
+      {
+        name: "Sharon McCarty",
+        text: "Amazing job! They did some cleaning after my mother passed, and I cannot say enough good things about them!!!! They were fast and they made the bathroom look like brand new.",
+      },
+      {
+        name: "Stella Mills",
+        text: "I had made an appointment with another service and on the day they were to clean my carpets they called and cancelled. I called J&W, explained the situation and they came out immediately. Willie and Diane did an exceptional job!",
+      },
+      {
+        name: "Claudia Wight",
+        text: "They did an amazing job! JW exceeded my expectations and I am thrilled with their service. I will be a customer for life.",
+      },
+      { name: "David Rode", text: "Great work" },
     ],
   },
 
